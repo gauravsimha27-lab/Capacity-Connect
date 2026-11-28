@@ -1,0 +1,6 @@
+{
+  "name": "CAPACITY CONNECT",
+  "description": "AI-Powered Digital Capacity Building & Competency Management Platform for Ministry of Earth Sciences (MoES) - SIH 2026",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
